@@ -9,7 +9,7 @@
 ---
 
 ## Proof of Concept
-<img width="720" height="1640" alt="Image" src="https://github.com/user-attachments/assets/ccee9b34-887c-4c3e-97c9-e25c55a209a6" />
+<img width="720" height="1640" alt="X (Twitter) Android SSL pinning bypass — HTTPS traffic intercepted in cleartext" src="https://github.com/user-attachments/assets/ccee9b34-887c-4c3e-97c9-e25c55a209a6" />
 
 
 
