@@ -11,7 +11,6 @@
 ## Proof of Concept
 <img width="1324" height="781" alt="Screenshot 2027-01-01 120616" src="https://github.com/user-attachments/assets/64413e09-58f5-4f4b-b822-12d879f2d417" />
 
-
 ---
 
 ## Supported X (Twitter) Version
